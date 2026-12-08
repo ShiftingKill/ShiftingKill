@@ -72,9 +72,9 @@ Developer of **PhatLoots: Advanced Loot Tables**, a Minecraft server plugin for 
 ## 🗺️ From the raids
 
 <p align="center">
-  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="https://shiftingkill.github.io/escape-from-tarkraft/img/map-interchange.jpg" width="32%" alt="Tarkraft: Interchange map"></a>
-  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="https://shiftingkill.github.io/escape-from-tarkraft/img/extract.jpg" width="32%" alt="Tarkraft: extraction zone"></a>
-  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="https://shiftingkill.github.io/escape-from-tarkraft/img/the-hideout.jpg" width="32%" alt="Tarkraft: the hideout"></a>
+  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="assets/raid-floodlights.jpg" width="32%" alt="Tarkraft: floodlights over the hideout walkway"></a>
+  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="assets/raid-shoreline.jpg" width="32%" alt="Tarkraft: Shoreline map"></a>
+  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="assets/raid-hideout.jpg" width="32%" alt="Tarkraft: the hideout, generator on"></a>
 </p>
 
 <div align="center">
