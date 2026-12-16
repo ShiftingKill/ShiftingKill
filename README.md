@@ -9,7 +9,8 @@
 <a href="https://discord.gg/7KVa7nMUbP"><img src="https://img.shields.io/badge/Discord-Tarkraft-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://tarkraft.net/wiki/"><img src="https://img.shields.io/badge/Wiki-Tarkraft-E0A526?style=for-the-badge&logo=bookstack&logoColor=white" alt="Tarkraft Wiki"></a>
 <a href="https://store.tarkraft.net/"><img src="https://img.shields.io/badge/Store-Support%20Tarkraft-2EA043?style=for-the-badge&logo=shopify&logoColor=white" alt="Tarkraft Store"></a>
-<a href="https://apps.microsoft.com/detail/9NF5XD65MQ2S"><img src="https://img.shields.io/badge/Microsoft%20Store-ScreenCap%2B-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="ScreenCap+ on the Microsoft Store"></a>
+<a href="https://ko-fi.com/tarkraft"><img src="https://img.shields.io/badge/Ko--fi-Tip%20Tarkraft-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white" alt="Tip Escape From Tarkraft on Ko-fi"></a>
+<a href="https://apps.microsoft.com/detail/9nf5xd65mq2s?hl=en-US&amp;gl=US"><img src="https://img.shields.io/badge/Microsoft%20Store-ScreenCap%2B-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="ScreenCap+ on the Microsoft Store"></a>
 
 </div>
 
@@ -26,7 +27,7 @@
 
 `Java` · `Fabric 1.21.11` · `Multiplayer` · `Custom maps`
 
-[Modpack](https://modrinth.com/modpack/escape-from-tarkraft) · [Client mod](https://modrinth.com/mod/escape-from-tarkraft-mod) · [Server](https://modrinth.com/server/escape-from-tarkraft-online) · [CurseForge](https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft) · [Jar releases](https://github.com/ShiftingKill/Tarkraft-Releases/releases)
+[Modpack](https://modrinth.com/modpack/escape-from-tarkraft) · [Client mod](https://modrinth.com/mod/escape-from-tarkraft-mod) · [Server](https://modrinth.com/server/escape-from-tarkraft-online) · [CurseForge](https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft) · [Jar releases](https://github.com/ShiftingKill/Tarkraft-Releases/releases) · [Tip on Ko-fi](https://ko-fi.com/tarkraft)
 
 <a href="https://github.com/ShiftingKill/Tarkraft-Releases/releases/latest"><img src="https://img.shields.io/github/v/release/ShiftingKill/Tarkraft-Releases?style=flat-square&logo=github&label=latest%20mod%20release&color=e0a526" alt="Latest Escape From Tarkraft mod release"></a>
 
@@ -38,7 +39,7 @@ A Windows **screenshot tool** on the Microsoft Store: park capture frames over a
 
 `Python` · `PySide6 / Qt` · `MSIX` · `Win32`
 
-<a href="https://apps.microsoft.com/detail/9NF5XD65MQ2S"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="150" alt="Get ScreenCap+ from the Microsoft Store"></a>
+<a href="https://apps.microsoft.com/detail/9nf5xd65mq2s?hl=en-US&amp;gl=US"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="150" alt="Get ScreenCap+ from the Microsoft Store"></a>
 
 </td>
 </tr>
