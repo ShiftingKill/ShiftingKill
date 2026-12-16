@@ -2,11 +2,13 @@
 
 <img src="assets/banner.svg" alt="ShiftingKill: Computer Engineer, Game and Tools Developer" width="100%">
 
-<a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=E0A526&center=true&vCenter=true&width=720&lines=Building+a+Tarkov-style+extraction+shooter+in+Minecraft;Raid.+Loot.+Extract.+Repeat.;Shipping+Windows+tools+to+the+Microsoft+Store;A+fancy+profile+is+not+a+reflection+of+work+ethic." alt="Typing intro"></a>
+<a href="https://tarkraft.net/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=E0A526&center=true&vCenter=true&width=720&lines=Building+a+Tarkov-style+extraction+shooter+in+Minecraft;Raid.+Loot.+Extract.+Repeat.;Shipping+Windows+tools+to+the+Microsoft+Store;A+fancy+profile+is+not+a+reflection+of+work+ethic." alt="Typing intro"></a>
 
 <a href="https://modrinth.com/modpack/escape-from-tarkraft"><img src="https://img.shields.io/modrinth/dt/escape-from-tarkraft?style=for-the-badge&logo=modrinth&logoColor=white&label=Modrinth&color=1bd96a" alt="Modrinth downloads"></a>
 <a href="https://www.curseforge.com/minecraft/modpacks/escape-from-tarkraft"><img src="https://img.shields.io/curseforge/dt/886757?style=for-the-badge&logo=curseforge&logoColor=white&label=CurseForge&color=f16436" alt="CurseForge downloads"></a>
 <a href="https://discord.gg/7KVa7nMUbP"><img src="https://img.shields.io/badge/Discord-Tarkraft-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://tarkraft.net/wiki/"><img src="https://img.shields.io/badge/Wiki-Tarkraft-E0A526?style=for-the-badge&logo=bookstack&logoColor=white" alt="Tarkraft Wiki"></a>
+<a href="https://store.tarkraft.net/"><img src="https://img.shields.io/badge/Store-Support%20Tarkraft-2EA043?style=for-the-badge&logo=shopify&logoColor=white" alt="Tarkraft Store"></a>
 <a href="https://apps.microsoft.com/detail/9NF5XD65MQ2S"><img src="https://img.shields.io/badge/Microsoft%20Store-ScreenCap%2B-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="ScreenCap+ on the Microsoft Store"></a>
 
 </div>
@@ -19,7 +21,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### 🔫 [Escape From Tarkraft](https://shiftingkill.github.io/escape-from-tarkraft/)
+### 🔫 [Escape From Tarkraft](https://tarkraft.net/)
 **Owner / developer.** A hardcore, Tarkov-style **extraction shooter inside Minecraft**: modular guns with real ballistics, armor plates, limb-based health, raids on big custom maps, bosses, quests, a hideout, a flea market and player trading.
 
 `Java` · `Fabric 1.21.11` · `Multiplayer` · `Custom maps`
@@ -72,9 +74,9 @@ Developer of **PhatLoots: Advanced Loot Tables**, a Minecraft server plugin for 
 ## 🗺️ From the raids
 
 <p align="center">
-  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="assets/raid-floodlights.jpg" width="32%" alt="Tarkraft: floodlights over the hideout walkway"></a>
-  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="assets/raid-shoreline.jpg" width="32%" alt="Tarkraft: Shoreline map"></a>
-  <a href="https://shiftingkill.github.io/escape-from-tarkraft/"><img src="assets/raid-hideout.jpg" width="32%" alt="Tarkraft: the hideout, generator on"></a>
+  <a href="https://tarkraft.net/"><img src="assets/raid-floodlights.jpg" width="32%" alt="Tarkraft: floodlights over the hideout walkway"></a>
+  <a href="https://tarkraft.net/"><img src="assets/raid-shoreline.jpg" width="32%" alt="Tarkraft: Shoreline map"></a>
+  <a href="https://tarkraft.net/"><img src="assets/raid-hideout.jpg" width="32%" alt="Tarkraft: the hideout, generator on"></a>
 </p>
 
 <div align="center">
